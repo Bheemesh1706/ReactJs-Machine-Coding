@@ -1,0 +1,14 @@
+{
+    "name": "react-machine",
+    "private": true,
+    "packageManager": "pnpm@9.0.0",
+    "dependencies": {
+      "react": "^19.2.0",
+      "react-dom": "^19.2.0"
+    },
+    "scripts": {
+      "dev": "pnpm -r dev",
+      "build": "pnpm -r build"
+    }
+  }
+  
