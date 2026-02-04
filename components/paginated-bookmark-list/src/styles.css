@@ -1,0 +1,136 @@
+/* styles.css */
+
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #f6f6f6;
+    margin: 0;
+    padding: 40px;
+  }
+  
+  .paginated-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 32px 40px 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  }
+  
+  /* Header */
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+  }
+  
+  .header h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+  }
+  
+  .header label {
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+  }
+  
+  /* Article cards */
+  
+  .article-card {
+    border: 2px solid #e1e1e1;
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+    background: #fff;
+  }
+  
+  .article-card:hover {
+    box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+    transform: translateY(-2px);
+  }
+  
+  .article-card h3 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .article-card p {
+    margin-top: 12px;
+    font-size: 20px;
+    color: #111;
+  }
+  
+  /* Bookmark star */
+  
+  .bookmark {
+    font-size: 28px;
+    color: #cfcfcf;
+    user-select: none;
+    transition: transform 0.15s ease, color 0.15s ease;
+  }
+  
+  .bookmark:hover {
+    transform: scale(1.15);
+  }
+  
+  .bookmark.active {
+    color: #f5c518; /* golden */
+  }
+  
+  /* Pagination */
+  
+  .pagination {
+    margin-top: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .pagination button {
+    padding: 8px 18px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    background: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  
+  .pagination button:hover:not(:disabled) {
+    background: #f0f0f0;
+  }
+  
+  .pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+  
+  .pagination span {
+    font-size: 18px;
+    font-weight: 500;
+  }
+  
+  /* Empty state */
+  
+  [data-testid="no-articles-message"] {
+    text-align: center;
+    font-size: 22px;
+    color: #777;
+    margin-top: 40px;
+  }
+  
